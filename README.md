@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/cover.png" alt="Skills Master Starter" width="600">
+</p>
+
+<p align="center">
   <strong>AI Agent Skills - Building in the Vibe Coding era</strong>
 </p>
 
