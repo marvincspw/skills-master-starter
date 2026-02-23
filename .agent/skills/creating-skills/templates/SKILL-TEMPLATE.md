@@ -1,45 +1,73 @@
 ---
-name: {{SKILL_NAME}}
-description: {{DESCRIPTION}}
-trigger: {{TRIGGER_CONDITIONS}}
-scope: {{SCOPE}}  # Options: root, ui, api, backend, frontend
+name: <skill-name-in-gerund-format>
+description: <Third-person description. What it does and when to use it. Max 1024 chars. Example: "Extracts data from PDFs. Use when user mentions document processing.">
+trigger: <Specific phrase or context that activates this skill.>
+scope: root
 metadata:
   author: skills-master
   version: 1.0.0
-  category: {{CATEGORY}}  # Options: workflow, patterns, design, data-extraction, meta, ideation
+  category: <ideation | design | workflow | patterns | deployment | testing | data-extraction | meta | communication>
 auto_invoke:
-  - {{AUTO_INVOKE_1}}
-  - {{AUTO_INVOKE_2}}
+  - <keyword-1>
+  - <keyword-2>
+  - <keyword-3>
 tools:
   - read
   - write
-  # Add more as needed: bash, search, grep
+  # Add as needed: bash, run_command, view_file, write_to_file, search
 ---
 
-# {{SKILL_TITLE}}
+# <Skill Title — Human Readable>
 
 ## When to use this skill
-- {{TRIGGER_1}}
-- {{TRIGGER_2}}
-- {{TRIGGER_3}}
+
+- <Trigger condition 1>
+- <Trigger condition 2>
+- <Trigger condition 3>
 
 ## Workflow
-- [ ] **Step 1**: {{WORKFLOW_STEP_1}}
-- [ ] **Step 2**: {{WORKFLOW_STEP_2}}
-- [ ] **Step 3**: {{WORKFLOW_STEP_3}}
-- [ ] **Step 4**: {{WORKFLOW_STEP_4}}
+
+- [ ] **<Step 1>**: <What happens in this step>
+- [ ] **<Step 2>**: <What happens in this step>
+- [ ] **<Step 3>**: <What happens in this step>
+- [ ] **<Step 4>**: <What happens in this step>
 
 ## Instructions
 
-### 1. {{SECTION_1_TITLE}}
-{{SECTION_1_CONTENT}}
+### 1. <First Major Section Title>
 
-### 2. {{SECTION_2_TITLE}}
-{{SECTION_2_CONTENT}}
+- <Specific instruction or rule>
+- <Specific instruction or rule>
 
-### 3. {{SECTION_3_TITLE}}
-{{SECTION_3_CONTENT}}
+```bash
+# Low-freedom operation: use exact commands
+<exact command here>
+```
+
+### 2. <Second Major Section Title>
+
+```typescript
+// Medium-freedom template: fill in the blanks
+<code template here>
+```
+
+### 3. Output & Deliverables
+
+- **File:** `<path/to/output/file.md>`
+- **Format:** <Markdown | JSON | TypeScript | bash>
+- **Contents:** <What should be in the output>
 
 ## Resources
-- [Resource 1](resources/{{RESOURCE_1}})
-- [Resource 2](resources/{{RESOURCE_2}})
+
+- [<Resource Name>](<path/to/resource/or/url>) — <When to consult this>
+
+<!--
+=== PRE-PUBLISH CHECKLIST (delete this block before committing) ===
+- [ ] Skill name is in gerund format (e.g., managing-, creating-, generating-)
+- [ ] Description is 3rd person and includes a clear "Use when..." clause
+- [ ] All YAML frontmatter fields are filled (no angle-bracket placeholders)
+- [ ] SKILL.md is under 500 lines — move extra content to resources/
+- [ ] All files referenced in "Resources" section actually exist
+- [ ] Workflow checklist has between 3 and 7 steps
+- [ ] Ran: git add . && git commit -m "feat(skills): add <skill-name>"
+-->

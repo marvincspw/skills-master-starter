@@ -1,22 +1,26 @@
-# AGENTS.md - Skills Master Starter
+# Skills Master Starter — Agent Index
 
-> Auto-generated for Starter tier
+This file lists all AI agent skills included in this package.
+Your AI agent (Cursor, Windsurf, Claude, etc.) will use these automatically.
 
-## Available Skills (3)
+## Included Skills (3)
 
-| Skill | Trigger |
-|-------|---------|
-| `github-pr` | When creating PRs or commit messages |
-| `brainstorming-ideas` | When exploring ideas or designs |
-| `creating-skills` | When building new skills |
+| Skill | Category | Trigger |
+|-------|----------|---------|
+| `brainstorming-ideas` | Ideation | "brainstorm", "design feature", "explore ideas" |
+| `creating-skills` | Meta | "create a skill", "new skill for..." |
+| `github-pr` | Workflow | "create PR", "commit message", "pull request" |
 
-## Auto-Invoke
+## Quick Start
 
-When working on tasks, load the corresponding skill:
+```bash
+# Copy skills to your project
+cp -r .agent/skills your-project/.agent/
+```
 
-- **github-pr** → `.agent/skills/github-pr/SKILL.md`
-- **brainstorming-ideas** → `.agent/skills/brainstorming-ideas/SKILL.md`
-- **creating-skills** → `.agent/skills/creating-skills/SKILL.md`
+Then ask your AI: *"Create a PR for this feature"* and the skill activates automatically.
 
----
-*Skills Master Starter - Free Tier*
+## Upgrade
+
+- **Developer Pack ($9.99)** → 8 skills — [Get it](https://marvincspw.gumroad.com/l/skills-master-developer)
+- **Levels Edition ($19.99)** → 11 skills — [Get it](https://marvincspw.gumroad.com/l/skills-master-levels)
